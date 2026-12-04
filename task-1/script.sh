@@ -1,7 +1,4 @@
 #!/bin/bash
-echo -n "Analyst: "
-whoami
-echo -n "Machine: "
-hostname
-echo -n "Date: "
-date
+echo "Analyst: $(whoami)"
+echo "Machine: $(hostname)"
+echo "Date: $(date)"
